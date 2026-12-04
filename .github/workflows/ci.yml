@@ -1,0 +1,29 @@
+name: CognitiveRAG CI & Ragas Gate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-ragas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]" jieba
+      - run: pytest -v
+      - run: python -m cognitiverag.evaluation.benchmark_dataset
+      - name: Verify Ragas Regression Thresholds
+        run: |
+          python -c "
+          import json
+          r = json.load(open('ragas_benchmark_results.json'))
+          opt = r['optimized_avg']
+          imp = r['relative_improvement_pct']
+          assert imp['context_precision'] >= 35.0
+          assert opt['faithfulness'] >= 0.85
+          assert opt['answer_relevancy'] >= 0.85
+          print('All CognitiveRAG CI gates passed!')
+          "

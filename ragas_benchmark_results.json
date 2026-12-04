@@ -1,0 +1,229 @@
+{
+  "dataset_size": 8,
+  "baseline_avg": {
+    "context_precision": 0.6354,
+    "context_recall": 0.9437,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.7614
+  },
+  "optimized_avg": {
+    "context_precision": 0.9375,
+    "context_recall": 1.0,
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.8745
+  },
+  "relative_improvement_pct": {
+    "context_precision": 47.54,
+    "context_recall": 5.96,
+    "faithfulness": 0.0,
+    "answer_relevancy": 14.85
+  },
+  "baseline_samples": [
+    {
+      "sample_id": "Q01",
+      "question": "How does Unstructured improve PDF parsing over traditional text extractors?",
+      "context_precision": 0.5,
+      "context_recall": 0.8,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6947,
+      "retrieved_ids": [
+        "chk_4c67ca96b9",
+        "chk_14c9b1f60b",
+        "chk_bec48356d1",
+        "chk_e4a304e953"
+      ]
+    },
+    {
+      "sample_id": "Q02",
+      "question": "Why does LangChain MarkdownHeaderTextSplitter plus semantic splitting preserve document logic?",
+      "context_precision": 1.0,
+      "context_recall": 0.75,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5722,
+      "retrieved_ids": [
+        "chk_06ab60440a",
+        "chk_f275131c38",
+        "chk_28abe324af",
+        "chk_9af365fb13"
+      ]
+    },
+    {
+      "sample_id": "Q03",
+      "question": "When does BM25 outperform dense embeddings in technical RAG retrieval?",
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9688,
+      "retrieved_ids": [
+        "chk_f7ed835b1c",
+        "chk_b11f257970",
+        "chk_9af365fb13",
+        "chk_26731cb86d"
+      ]
+    },
+    {
+      "sample_id": "Q04",
+      "question": "How do RRF, Multi-Query Expansion, and HyDE work together to boost recall?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7888,
+      "retrieved_ids": [
+        "chk_f7ed835b1c",
+        "chk_9af365fb13",
+        "chk_f3110e7e1e",
+        "chk_b11f257970"
+      ]
+    },
+    {
+      "sample_id": "Q05",
+      "question": "How does Episodic Memory achieve both temporal traceability and semantic recall?",
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "retrieved_ids": [
+        "chk_28abe324af",
+        "chk_f275131c38",
+        "chk_06ab60440a",
+        "chk_14c9b1f60b"
+      ]
+    },
+    {
+      "sample_id": "Q06",
+      "question": "What typed relationships does Semantic Memory store in Neo4j for logical reasoning?",
+      "context_precision": 0.3333,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5088,
+      "retrieved_ids": [
+        "chk_f275131c38",
+        "chk_28abe324af",
+        "chk_230d50f8cb",
+        "chk_ecf557cd83"
+      ]
+    },
+    {
+      "sample_id": "Q07",
+      "question": "What four metrics does Ragas use to evaluate RAG quality and hallucination suppression?",
+      "context_precision": 0.25,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5581,
+      "retrieved_ids": [
+        "chk_26731cb86d",
+        "chk_230d50f8cb",
+        "chk_14c9b1f60b",
+        "chk_bec48356d1"
+      ]
+    },
+    {
+      "sample_id": "Q08",
+      "question": "What role does Qdrant play in dense vector search?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "retrieved_ids": [
+        "chk_f7ed835b1c",
+        "chk_d22d4a6446",
+        "chk_9af365fb13",
+        "chk_ecf557cd83"
+      ]
+    }
+  ],
+  "optimized_samples": [
+    {
+      "sample_id": "Q01",
+      "question": "How does Unstructured improve PDF parsing over traditional text extractors?",
+      "context_precision": 0.5,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9466,
+      "retrieved_ids": [
+        "chk_9e49366da3",
+        "chk_85b99cfed0"
+      ]
+    },
+    {
+      "sample_id": "Q02",
+      "question": "Why does LangChain MarkdownHeaderTextSplitter plus semantic splitting preserve document logic?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6012,
+      "retrieved_ids": [
+        "chk_78b3598a1d"
+      ]
+    },
+    {
+      "sample_id": "Q03",
+      "question": "When does BM25 outperform dense embeddings in technical RAG retrieval?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9651,
+      "retrieved_ids": [
+        "chk_c1ea3a6c1b",
+        "chk_45458face7",
+        "chk_b8bc54e4da"
+      ]
+    },
+    {
+      "sample_id": "Q04",
+      "question": "How do RRF, Multi-Query Expansion, and HyDE work together to boost recall?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8094,
+      "retrieved_ids": [
+        "chk_b8bc54e4da"
+      ]
+    },
+    {
+      "sample_id": "Q05",
+      "question": "How does Episodic Memory achieve both temporal traceability and semantic recall?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9889,
+      "retrieved_ids": [
+        "chk_8299c71cee"
+      ]
+    },
+    {
+      "sample_id": "Q06",
+      "question": "What typed relationships does Semantic Memory store in Neo4j for logical reasoning?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8745,
+      "retrieved_ids": [
+        "chk_91d383bbbf"
+      ]
+    },
+    {
+      "sample_id": "Q07",
+      "question": "What four metrics does Ragas use to evaluate RAG quality and hallucination suppression?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8598,
+      "retrieved_ids": [
+        "chk_9b773e86c2",
+        "chk_4004eaf962"
+      ]
+    },
+    {
+      "sample_id": "Q08",
+      "question": "What role does Qdrant play in dense vector search?",
+      "context_precision": 1.0,
+      "context_recall": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9504,
+      "retrieved_ids": [
+        "chk_45458face7"
+      ]
+    }
+  ]
+}

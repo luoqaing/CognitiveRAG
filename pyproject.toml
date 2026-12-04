@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cognitiverag"
+version = "0.2.0"
+description = "Multi-Dimensional Bionic Cognitive Memory & High-Precision RAG Intelligent Document Q&A System"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7.0",
+    "pydantic-settings>=2.2.0",
+    "fastapi>=0.111.0",
+    "uvicorn>=0.30.0",
+    "httpx>=0.27.0",
+    "python-multipart>=0.0.9",
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-text-splitters>=0.3.0",
+    "langgraph>=0.2.0",
+    "qdrant-client>=1.11.0",
+    "neo4j>=5.20.0",
+    "rank-bm25>=0.2.2",
+    "jieba>=0.42.1",
+    "pypdf>=4.2.0",
+    "pymupdf>=1.24.0",
+    "networkx>=3.3",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.5.0",
+    "openai>=1.30.0",
+    "reportlab>=4.2.0",
+]
+
+[project.optional-dependencies]
+unstructured = ["unstructured[pdf]>=0.15.0"]
+ragas = ["ragas>=0.2.0"]
+dev = ["pytest>=8.2.0", "pytest-asyncio>=0.23.0"]
+
+[project.scripts]
+cognitiverag = "cognitiverag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
